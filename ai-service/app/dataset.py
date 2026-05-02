@@ -1,0 +1,18 @@
+TRAINING_DATA = [
+    ("I want a refund", "Refund"),
+    ("Please refund my payment", "Refund"),
+    ("I was charged twice", "Refund"),
+    ("Can I get my money back?", "Refund"),
+    ("This product is broken", "Complaint"),
+    ("I am unhappy with the service", "Complaint"),
+    ("The order arrived damaged", "Complaint"),
+    ("This is very disappointing", "Complaint"),
+    ("How do I reset my password?", "Inquiry"),
+    ("Where is my order?", "Inquiry"),
+    ("What are your business hours?", "Inquiry"),
+    ("Can you explain my invoice?", "Inquiry"),
+    ("The app keeps crashing", "Technical Issue"),
+    ("I cannot login to my account", "Technical Issue"),
+    ("The website shows an error", "Technical Issue"),
+    ("Payment page is not loading", "Technical Issue"),
+]

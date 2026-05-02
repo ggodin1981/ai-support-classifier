@@ -1,0 +1,14 @@
+INFO:     127.0.0.1:9763 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9765 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9766 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65346 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65346 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60618 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60618 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8349 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8349 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60650 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60650 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:31752 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:8607 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:8607 - "GET /openapi.json HTTP/1.1" 200 OK

@@ -1,0 +1,9 @@
+CREATE TABLE SupportPredictions (
+    Id INT IDENTITY(1,1) PRIMARY KEY,
+    Message NVARCHAR(MAX) NOT NULL,
+    Category NVARCHAR(100) NOT NULL,
+    Confidence FLOAT NOT NULL,
+    AssignedTeam NVARCHAR(150) NOT NULL,
+    ModelVersion NVARCHAR(50) NULL,
+    CreatedAtUtc DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME()
+);

@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.pytest_cache/
+
+# .NET
+bin/
+obj/
+.vs/
+*.user
+
+# OS/editor
+.DS_Store
+.vscode/

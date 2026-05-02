@@ -1,0 +1,19 @@
+services:
+  ai-service:
+    build: ./ai-service
+    environment:
+      AI_SERVICE_API_KEY: dev-secret-key
+    ports:
+      - "8000:8000"
+
+  dotnet-api:
+    build: ./dotnet-api
+    environment:
+      AiService__BaseUrl: http://ai-service:8000
+      AiService__ApiKey: dev-secret-key
+      AiService__TimeoutSeconds: 10
+      ASPNETCORE_URLS: http://+:8080
+    ports:
+      - "5000:8080"
+    depends_on:
+      - ai-service
